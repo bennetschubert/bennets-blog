@@ -1,0 +1,8 @@
+graph TD
+    a[Write Text] --> b[Pelican]
+    b --> c[Render Markdown]
+    b --> c1[Do something in parallel]
+    c --> e[Encounter Fences]
+    e --> f[Render Diagram]
+    c1 --> g[Output HTML]
+    f --> g
