@@ -1,5 +1,7 @@
 # Bennet's Blog
 
+Find the hosted version of the blog at [trebuhcs.de](https://trebuhcs.de)
+
 ## Setup
 
 To install the dependencies run
