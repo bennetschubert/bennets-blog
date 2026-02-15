@@ -1,6 +1,6 @@
 Title: Notes on using pelican
 Date: 2026-02-01 15:29
-Modified: 2026-02-01 15:29
+Modified: 2026-02-15 21:11
 Category: Python
 Tags: pelican, publishing
 Slug: notes-on-using-pelican
@@ -24,3 +24,5 @@ The only command I will need from now on to publish my blog is
 ```bash
 uv run --with invoke invoke publish
 ```
+
+Add code higligting by installing `pygments` see information on [codehilite](https://python-markdown.github.io/extensions/code_hilite/)

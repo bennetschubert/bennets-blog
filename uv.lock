@@ -24,6 +24,7 @@ dependencies = [
     { name = "pelican", extra = ["markdown"] },
     { name = "pelican-jinja2content" },
     { name = "pelican-markdown-include" },
+    { name = "pygments" },
 ]
 
 [package.metadata]
@@ -32,6 +33,7 @@ requires-dist = [
     { name = "pelican", extras = ["markdown"], specifier = ">=4.11.0.post0" },
     { name = "pelican-jinja2content", specifier = ">=1.0.1" },
     { name = "pelican-markdown-include", specifier = ">=1.0.6" },
+    { name = "pygments", specifier = ">=2.18.0" },
 ]
 
 [[package]]

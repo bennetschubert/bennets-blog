@@ -34,6 +34,8 @@ THEME = "./theme"
 
 MARKDOWN = {
     'extension_configs': {
+        'markdown.extensions.codehilite': {"css_class": "highlight"},
+        'markdown.extensions.extra': {},
         'markdown_include.include': {
             'base_path': 'content'
         },

@@ -9,4 +9,5 @@ dependencies = [
     "pelican-jinja2content>=1.0.1",
     "pelican-markdown-include>=1.0.6",
     "pelican[markdown]>=4.11.0.post0",
+    "pygments>=2.18.0",
 ]
