@@ -40,12 +40,12 @@ module railModule() {
 
 module snapModule() {
   module snapBase()
-    translate([0, -clearance, tightClearance])
-      cube([moduleSize, railWidth + 2 * clearance, snapBaseThickness]);
+    translate([0, -clearance - tiny / 2, tightClearance])
+      cube([moduleSize, railWidth + 2 * clearance + tiny, snapBaseThickness]);
 
   module snapPin()
-    translate([wallWidth / 2 + clearance, wallWidth + clearance, -holeDepth + tightClearance])
-      cube([pinWidthRespectingClearance, railWidth - wallWidth * 2 - 2 * clearance, holeDepth]);
+    translate([wallWidth / 2 + clearance, wallWidth + clearance, -holeDepth + tightClearance - tiny])
+      cube([pinWidthRespectingClearance, railWidth - wallWidth * 2 - 2 * clearance, holeDepth + tiny]);
 
   module snapArm(offsetY, _mirror = 0) {
     translate([0, -snapArmThickness - clearance + offsetY, -railHeight]) mirror([0, _mirror, 0]) {
@@ -118,7 +118,7 @@ module cuttingBoardHolder(railLength = 100, outerWidth = 80, snapModuleCount = 2
     union() {
       translate([0, railOffset, 0]) snap(snapModuleCount);
       translate([0, -railOffset - railWidth, 0]) snap(snapModuleCount);
-      translate([0, 0, railHeight + tightClearance + snapBaseThickness]) rotate([0, 90, 0]) {
+      translate([0, 0, railHeight + tightClearance + snapBaseThickness - tiny]) rotate([0, 90, 0]) {
           difference() {
             linear_extrude(standThickness) arc(innerRadius, [270, 90], overallSnapWidth, 800);
             translate([0, 0, -tiny]) linear_extrude(standThickness + 2 * tiny)
@@ -137,5 +137,5 @@ module cuttingBoardHolder(railLength = 100, outerWidth = 80, snapModuleCount = 2
   for (slot = slots) translate([slot, 0, 0]) stand();
 }
 
-translate([0, -75, 0]) coin(); 
+translate([0, -75, 0]) coin();
 cuttingBoardHolder(railLength=100, outerWidth=80, snapModuleCount=2, boardSizes=[5, 4, 1]);

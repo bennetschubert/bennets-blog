@@ -1,7 +1,7 @@
 Title: The three dimensions of code
 Date: 2026-02-15 11:06
-Modified: 2026-02-15 11:06
-Category: OpenSCAD, 3D-Printing
+Modified: 2026-02-16 19:23
+Category: 3D Printing
 Tags: openscad, 3dprinting
 Slug: three-dimensions-of-code
 Authors: Bennet Schubert
@@ -64,7 +64,33 @@ Which when rendered looks like this.
 
 ## Printing the model
 
-__TODO__: Document which settings were used for printing, what went wrong, what went well? Also add a photo of the finished print in equipped with cutting boards.
+### Export as STL
+
+To export the .stl file for loading into your favorite slicer software the follow those two steps:
+
+1. Design -> Render (F6)
+2. File -> Export -> STL Export (F7)
+
+The render step takes quite a while (for me it is around 2 minutes). After that save the resulting stl file to a place where you can find it.
+
+Open up PrusaSlicer and load the stl file.  Right click the model in the model tree and click "Split -> Into Objects"
+
+When doing this for the first time my model was split into much more parts than I was expecting.
+I fixed the problem by adding tiny offsets my design in some places so that there is always an overlap > 0 between connected parts.
+Sometimes this tiny offset is also called eps.
+
+I adjusted the parts orientation such that they are laying flat for optimal printing.
+
+I left all the settings at their default values (no support, .2mm speed profile) and went on to print my model usin white eSUN ePETG filament on my prusa xl.
+The print time was estimated to be ~1h 20min.
+
+Here is a screenshot of the sliced model in prusa slicer including the statistics in german.
+
+![screenshot of sliced model in prusa slicer]({attach}/screenshot_prusa_slicer.png)
+
+One and a half hour later I presented the finished print to my family!
+
+__TODO__: Add photo of the finished print
 
 ## What I have learned
 

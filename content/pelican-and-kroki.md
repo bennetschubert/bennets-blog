@@ -20,8 +20,10 @@ Lets start and see what you will be able to do when you are finished reading thi
 By inserting this code into your sites markdown: <sub>(remove the space after the first backtick)</sub>
 
 
-```<your diagram type e.g. mermaid>
+```
+` ``<your diagram type e.g. mermaid>
 {!diagram1.mermaid!}
+` ``
 ```
 
 You will get this fancy diagram rendered inside your websites code.
